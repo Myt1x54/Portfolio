@@ -8,6 +8,7 @@ export const profile = {
   email: "abdulmoiz56898@gmail.com",
   github: "https://github.com/Myt1x54",
   linkedin: "https://www.linkedin.com/in/abdul-moiz-615781365/",
+  resume: "/AbdulMoiz_CV.pdf",
   tagline:
     "I build AI agents, MLOps pipelines, full-stack web apps & Android software.",
   summary:

@@ -1,0 +1,140 @@
+cv:
+  name: Abdul Moiz
+  location: Rawalpindi, Pakistan
+  email: abdulmoiz56898@gmail.com
+  website: https://portfolio-pi-rust-1b6wdzn0ix.vercel.app/
+  social_networks:
+    - network: LinkedIn
+      username: abdul-moiz-615781365
+    - network: GitHub
+      username: Myt1x54
+  sections:
+    summary:
+      - Computer Science undergraduate with hands-on experience across AI/LLM agents, MLOps, full-stack web, and mobile development. Skilled in building production-style MLOps pipelines, autonomous AI agents, Android apps in Kotlin, and backend systems with Node.js, FastAPI and .NET. Strong foundation in data structures, algorithms, and software design, with a growing focus on applied AI and developer tooling.
+    Experience:
+      - company: Fauji Fertilizer Company (FFC)
+        position: Web & App Developer Intern
+        location: Rawalpindi, Pakistan
+        start_date: 2026-07
+        end_date: 2026-08
+        highlights:
+          - Contributed to **Minute Sheet**, an internal .NET 8 Blazor tool for authoring minute sheets and routing them through a dynamic multi-step approval workflow.
+          - Built backend features with ASP.NET Core Identity (email-OTP verification) and EF Core / SQL Server.
+          - Developed an AI meeting feature with real-time speech-to-text dictation via Whisper (English & Urdu) plus Urdu-to-English translation.
+          - Integrated LLM-powered summarization to auto-generate summaries, action items, and agendas from transcribed content.
+    Projects:
+      - name: "ProcSense — VR Pre-Operative Training Simulator (Final Year Project)"
+        date: Sep 2026 – Present
+        highlights:
+          - VR training simulator (Meta Quest 2/3, Unity 6) guiding a trainee through pre-operative preparation to the WHO Time Out across two clinical scenarios.
+          - Built with a team on a server + database backend and an automated CI pipeline. *(Unity 6, C#, VR)*
+      - name: "NVDA Market Intelligence — Self-Operating MLOps Service"
+        date: Dec 2026
+        highlights:
+          - Unattended service predicting NVDA session direction, with automated drift detection, retraining, quality gates and model promotion.
+          - Full observability (MLflow, Prometheus, Grafana) via Docker Compose, deployed on Render. *(Python, Docker, MLflow, DVC)*
+      - name: "MLOps AI Agent — Production ML System Operator"
+        date: Nov 2026
+        highlights:
+          - Conversational agent (Gemini function-calling over 27 typed tools) operating a full ML system across DVC, MLflow, Airflow 3 and Kubernetes.
+          - Answers only from tool evidence; state-changing actions require human approval. Backed by a FastAPI service and 154 tests. *(Python, Gemini, K8s)*
+      - name: "GTA 6 News Radar — AI News Aggregation Pipeline"
+        date: Sep 2026 – Dec 2026
+        highlights:
+          - Collects, de-duplicates and clusters news into stories, then uses AI (Gemini + Groq) to summarize, score and rank them with email alerts.
+          - Python collector on GitHub Actions cron; Next.js + Tailwind PWA on Cloudflare Pages; Supabase for data + auth.
+      - name: "DevOps Repository Auditing Agent"
+        date: Oct 2026
+        highlights:
+          - AI agent (hand-written Python loop, no frameworks) that inspects a GitHub repo and writes an evidence-based JSON report of best-practice violations.
+          - Safety harness never runs target code, hides secrets, and verifies every finding against tool output. *(Python, Gemini / Claude)*
+      - name: "ML Inference API — MLOps CI/CD Pipeline"
+        date: Sep 2026
+        highlights:
+          - FastAPI inference service demonstrating a full CI/CD workflow — feature branches, PRs, automated CI, Docker, and versioned images on a registry.
+          - Full traceability chain from PR to commit to Git tag to Docker image digest. *(FastAPI, Docker, GitHub Actions)*
+      - name: "eBay PC Parts Deal-Finder"
+        date: Aug 2026 – Sep 2026
+        highlights:
+          - Monitors eBay UK for underpriced desktop PCs, extracts components (CPU/GPU/RAM), estimates resale value and emails profitable deals. *(Node.js, eBay API)*
+      - name: "Ringo — Real-Time Chat Application"
+        date: May 2026
+        highlights:
+          - Co-authored real-time chat app with servers, channels, DMs, threaded messaging over WebSockets, plus WebRTC voice rooms and file uploads. *(Next.js, Node.js)*
+      - name: "Property Dealer CRM System"
+        date: Apr 2026
+        highlights:
+          - Industry-style CRM with lead CRUD, rule-based scoring, agent assignment, RBAC (Admin/Agent), analytics dashboard and WhatsApp/email integration. *(Next.js 14, MongoDB, JWT)*
+      - name: "Parking Management System"
+        date: Apr 2026
+        highlights:
+          - Java Swing desktop app with Admin, Customer and Staff modules for parking slots, reservations, payments and reports, backed by MySQL.
+      - name: "SkillLink — Local Service Marketplace"
+        date: Oct 2025 – Dec 2025
+        highlights:
+          - Hybrid two-sided Android marketplace (Kotlin) with offline request drafting, cloud sync, Node.js REST APIs, MySQL, search/filtering and push notifications.
+      - name: "Socially — Social Networking Mobile App"
+        date: Sep 2025 – Nov 2025
+        highlights:
+          - Full-stack Android app (Kotlin) with auth, posts, stories, messaging, voice/video calls; Firebase + custom PHP/MySQL APIs and SQLite offline sync.
+      - name: "PowerTrack — Electricity Usage & Billing System"
+        date: Sep 2025 – Dec 2025
+        highlights:
+          - JavaFX desktop app with consumption tracking, billing, tariff management, load-shedding alerts and secure payments over SQL/JDBC.
+      - name: "Treaps vs BST — Randomized Search Trees Case Study"
+        date: Nov 2025 – Dec 2025
+        highlights:
+          - Implemented Treaps and BSTs from scratch and compared complexity, height and balancing on large Reddit datasets with stream processing. *(C++)*
+      - name: "CNET — Enterprise Network Design & Simulation"
+        date: Nov 2025 – Dec 2025
+        highlights:
+          - VLSM subnetting; OSPF (multi-area), EIGRP and RIP with route redistribution; DHCP, NAT and ACLs, verified end to end. *(Cisco Packet Tracer)*
+      - name: "TravelEase — Travel Management System"
+        date: Apr 2025 – May 2025
+        highlights:
+          - Full-stack Windows Forms (C#/.NET) desktop app with four user portals and a 22+ table SQL Server schema.
+      - name: "Air Traffic Control OS Simulator"
+        date: Apr 2025 – May 2025
+        highlights:
+          - Multithreaded simulation of flights, runways and airport operations using priority queues, mutexes and process forking. *(C++)*
+      - name: "GitLite — Custom Version Control System"
+        date: Dec 2024
+        highlights:
+          - Git-inspired CLI using AVL & Red-Black Trees for storage and a Merkle tree for file integrity. *(C++)*
+      - name: "Advanced Notepad with Smart Search"
+        date: Oct 2024 – Nov 2024
+        highlights:
+          - Console editor using a 2D doubly linked list, stacks for undo/redo, and an N-ary tree for smart suggestions. *(C++)*
+      - name: "Other Projects"
+        highlights:
+          - "Plagiarism Checker (cosine similarity), Zumba Game (x86 Assembly), Plants vs. Zombies & Centipede remakes (C++/SFML), Hangman — see GitHub for the full list."
+    Technical Skills:
+      - label: Languages
+        details: Python, C/C++, C#, Kotlin, Java, JavaScript, TypeScript, SQL, PHP
+      - label: AI / ML & MLOps
+        details: LLM Agents, Google Gemini, OpenRouter, Whisper (STT), MLflow, DVC, Apache Airflow, Prometheus/Grafana
+      - label: Web & Mobile
+        details: React, Next.js, Node.js, FastAPI, Android (Kotlin), Blazor / .NET, REST APIs, Firebase
+      - label: Databases
+        details: MySQL, SQL Server, MongoDB, Supabase, SQLite, EF Core / JDBC
+      - label: DevOps & Cloud
+        details: Docker, Kubernetes, GitHub Actions (CI/CD), Git, Cloudflare, Render
+      - label: Core CS
+        details: Data Structures & Algorithms, OOP, Software Design & Analysis, Multithreading, Computer Networks
+    Education:
+      - institution: FAST National University of Computer and Emerging Sciences (FAST NUCES)
+        area: Computer Science
+        degree: BS
+        location: Islamabad
+        start_date: 2023-08
+        end_date: 2027-06
+      - institution: FG Sir Syed College
+        area: Intermediate in Computer Science (ICS)
+        degree: ""
+        location: Rawalpindi
+        start_date: 2021-08
+        end_date: 2023-06
+design:
+  theme: classic
+  typography:
+    font_family: New Computer Modern
