@@ -2,7 +2,7 @@
 
 - Email: [abdulmoiz56898@gmail.com](mailto:abdulmoiz56898@gmail.com)
 - Location: Rawalpindi, Pakistan
-- Website: [portfolio-pi-rust-1b6wdzn0ix.vercel.app](https://portfolio-pi-rust-1b6wdzn0ix.vercel.app/)
+- Website: [moizmytix.vercel.app](https://moizmytix.vercel.app/)
 - LinkedIn: [abdul-moiz-615781365](https://linkedin.com/in/abdul-moiz-615781365)
 - GitHub: [Myt1x54](https://github.com/Myt1x54)
 

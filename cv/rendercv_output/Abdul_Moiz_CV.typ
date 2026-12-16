@@ -91,7 +91,7 @@
 #connections(
   [#connection-with-icon("location-dot")[Rawalpindi, Pakistan]],
   [#link("mailto:abdulmoiz56898@gmail.com", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[abdulmoiz56898\@gmail.com]]],
-  [#link("https://portfolio-pi-rust-1b6wdzn0ix.vercel.app/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[portfolio-pi-rust-1b6wdzn0ix.vercel.app]]],
+  [#link("https://moizmytix.vercel.app/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[moizmytix.vercel.app]]],
   [#link("https://linkedin.com/in/abdul-moiz-615781365", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[abdul-moiz-615781365]]],
   [#link("https://github.com/Myt1x54", icon: false, if-underline: false, if-color: false)[#connection-with-icon("github")[Myt1x54]]],
 )
