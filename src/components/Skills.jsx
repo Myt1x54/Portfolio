@@ -5,7 +5,7 @@ export default function Skills() {
     <section id="skills" className="section">
       <div className="container">
         <div className="section-head reveal">
-          <span className="section-tag">03. skills</span>
+          <span className="section-tag">04. skills</span>
           <h2 className="section-title">My toolbox</h2>
         </div>
 

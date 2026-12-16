@@ -19,7 +19,7 @@ export default function Projects() {
     <section id="projects" className="section">
       <div className="container">
         <div className="section-head reveal">
-          <span className="section-tag">02. projects</span>
+          <span className="section-tag">03. projects</span>
           <h2 className="section-title">Things I've built</h2>
           <p className="section-subtitle">
             {projects.length} projects across mobile, backend, systems and games.
@@ -66,6 +66,26 @@ export default function Projects() {
                   </div>
                   <span className="card__period">{p.period}</span>
                 </header>
+
+                {p.link && (
+                  <div className="card__links">
+                    {p.private ? (
+                      <span className="card__repo card__repo--private">
+                        🔒 private repo
+                      </span>
+                    ) : (
+                      <a
+                        href={p.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="card__repo"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        {"</>"} view code
+                      </a>
+                    )}
+                  </div>
+                )}
 
                 <p className="card__desc">{p.description}</p>
 

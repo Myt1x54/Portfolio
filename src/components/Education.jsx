@@ -5,7 +5,7 @@ export default function Education() {
     <section id="education" className="section">
       <div className="container">
         <div className="section-head reveal">
-          <span className="section-tag">04. education</span>
+          <span className="section-tag">05. education</span>
           <h2 className="section-title">Where I've studied</h2>
         </div>
 

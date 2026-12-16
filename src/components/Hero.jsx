@@ -32,10 +32,11 @@ function useTypewriter(words, speed = 90, pause = 1600) {
 
 export default function Hero() {
   const typed = useTypewriter([
+    "AI agents that reason over tools.",
+    "MLOps pipelines with MLflow & Docker.",
+    "full-stack apps with Next.js & FastAPI.",
     "Android apps with Kotlin.",
-    "REST APIs with Node.js & PHP.",
     "systems in C++ & Assembly.",
-    "data-structure-driven software.",
   ]);
 
   return (

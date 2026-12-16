@@ -28,7 +28,7 @@ export default function Contact() {
       <div className="container contact__inner">
         <div className="section-head reveal" style={{ textAlign: "center" }}>
           <span className="section-tag" style={{ justifyContent: "center" }}>
-            05. contact
+            06. contact
           </span>
           <h2 className="section-title">Let's build something</h2>
           <p className="section-subtitle" style={{ margin: "12px auto 0" }}>

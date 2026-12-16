@@ -359,11 +359,55 @@
   white-space: nowrap;
   flex-shrink: 0;
 }
+.card__links {
+  margin-top: 10px;
+}
+.card__repo {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--cyan);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  padding: 3px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  gap: 6px;
+}
+a.card__repo:hover {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.3);
+}
+.card__repo--private {
+  color: var(--text-faint);
+  border-color: var(--border);
+}
+
 .card__desc {
   color: var(--text-dim);
   font-size: 0.92rem;
   margin: 14px 0;
   flex-grow: 1;
+}
+
+/* Experience */
+.exp__content {
+  padding-bottom: 8px;
+}
+.exp__at {
+  color: var(--neon);
+  font-family: var(--mono);
+}
+.exp__company {
+  color: var(--text);
+}
+a.exp__company:hover {
+  color: var(--neon);
+}
+.exp__highlights {
+  margin-top: 14px;
+}
+.timeline__item .card__tech {
+  margin-top: 4px;
 }
 .card__highlights {
   display: grid;
