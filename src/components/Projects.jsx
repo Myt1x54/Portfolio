@@ -22,7 +22,7 @@ export default function Projects() {
           <span className="section-tag">03. projects</span>
           <h2 className="section-title">Things I've built</h2>
           <p className="section-subtitle">
-            {projects.length} projects across mobile, backend, systems and games.
+            {projects.length} projects across AI & ML, web, mobile, systems and games.
             Filter by category to explore.
           </p>
         </div>

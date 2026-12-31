@@ -23,9 +23,10 @@ export default function About() {
               <span className="term__prompt">$</span> focus --areas
             </p>
             <ul className="about__list">
+              <li>AI / LLM agents (Gemini, OpenRouter, Whisper)</li>
+              <li>MLOps (MLflow, DVC, Airflow, Docker)</li>
+              <li>Full-stack web (Next.js, FastAPI, Node.js, .NET)</li>
               <li>Mobile development (Android / Kotlin)</li>
-              <li>Backend & REST APIs (Node.js, PHP)</li>
-              <li>Databases (MySQL, SQL Server)</li>
               <li>Data structures, algorithms & systems programming</li>
             </ul>
           </div>

@@ -49,6 +49,8 @@ export const experience = [
   },
 ];
 
+// `link` is optional: leave it out when there's no repo to show and the card
+// hides its "view code" button. Set `private: true` for repos visitors can't open.
 export const projects = [
   {
     title: "ProcSense",
@@ -56,7 +58,7 @@ export const projects = [
     period: "Sep 2026 – Present",
     category: ["Games & XR", "Web & Backend"],
     featured: true,
-    private: true,
+    private: false,
     link: "https://github.com/ruhank-dev/procsense-fyp",
     tech: ["Unity 6", "C#", "Meta Quest", "VR", "CI/CD"],
     description:
@@ -246,8 +248,8 @@ export const projects = [
     period: "Oct 2025 – Dec 2025",
     category: ["Mobile", "Web & Backend"],
     featured: true,
-    private: false,
-    link: "https://github.com/Myt1x54",
+    private: true,
+    link: "https://github.com/SMR202/Skill-Link",
     tech: ["Kotlin", "Node.js", "MySQL", "REST API", "Android"],
     description:
       "Hybrid two-sided marketplace connecting users with nearby service providers.",
@@ -283,8 +285,6 @@ export const projects = [
     subtitle: "Electricity Usage & Billing System",
     period: "Sep 2025 – Dec 2025",
     category: ["Desktop", "Web & Backend"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["JavaFX", "Java", "SQL", "JDBC"],
     description:
       "Digital electricity billing and usage monitoring with real-time dashboards.",
@@ -300,9 +300,7 @@ export const projects = [
     subtitle: "Randomized Search Trees — Case Study",
     period: "Nov 2025 – Dec 2025",
     category: ["Systems & DSA"],
-    private: false,
-    link: "https://github.com/Myt1x54",
-    tech: ["C++", "Data Structures", "Algorithms"],
+    tech: ["Python", "Data Structures", "Algorithms"],
     description:
       "Treaps vs Binary Search Trees for social-media feed analysis on Reddit data.",
     highlights: [
@@ -317,8 +315,6 @@ export const projects = [
     subtitle: "Enterprise Network Design & Simulation",
     period: "Nov 2025 – Dec 2025",
     category: ["Networking"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["Cisco Packet Tracer", "OSPF", "EIGRP", "RIP"],
     description:
       "Large-scale enterprise network designed and simulated end to end.",
@@ -334,8 +330,6 @@ export const projects = [
     subtitle: "Travel Management System",
     period: "Apr 2025 – May 2025",
     category: ["Desktop", "Web & Backend"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["C#", ".NET", "Windows Forms", "SQL Server"],
     description:
       "Full-stack desktop app with four portals: Traveler, Provider, Operator, Admin.",
@@ -349,8 +343,6 @@ export const projects = [
     subtitle: "Multithreaded Airport Operations",
     period: "Apr 2025 – May 2025",
     category: ["Systems & DSA"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["C++", "Multithreading", "OS", "Mutexes"],
     description:
       "Multithreaded simulation managing flights, runways, and airport operations.",
@@ -395,8 +387,6 @@ export const projects = [
     subtitle: "Document Similarity Tool",
     period: "Sep 2024",
     category: ["Systems & DSA"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["C++", "Cosine Similarity"],
     description:
       "Console tool comparing two documents to detect textual overlap.",
@@ -407,8 +397,6 @@ export const projects = [
     subtitle: "x86 Assembly Game",
     period: "Dec 2024",
     category: ["Games & XR", "Systems & DSA"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["x86 Assembly", "Irvine32"],
     description:
       "Zumba-style game built in Assembly with procedures and memory manipulation.",
@@ -449,8 +437,6 @@ export const projects = [
     subtitle: "Console Word Game",
     period: "Oct 2023",
     category: ["Games & XR"],
-    private: false,
-    link: "https://github.com/Myt1x54",
     tech: ["C++"],
     description: "Console word-guessing game with random word selection.",
     highlights: ["Life tracking and input validation."],

@@ -5,7 +5,7 @@ An interactive, dark/neon + terminal-themed portfolio built with **React + Vite*
 ## Features
 
 - 🖥️ Terminal-style hero with typewriter effect
-- 🗂️ **Project filtering** by category (Mobile, Backend, Desktop, Games, DSA & Systems, Networking)
+- 🗂️ **Project filtering** by category (AI & ML, Web & Backend, Mobile, Desktop, Games & XR, Systems & DSA, Networking)
 - 🔎 Expandable project cards with per-project highlights
 - 🌟 Scroll-reveal animations, responsive layout, mobile nav
 
@@ -34,5 +34,11 @@ npm run preview   # preview the production build
 
 ## Editing content
 
-All CV content lives in [`src/data/portfolio.js`](src/data/portfolio.js) — update projects,
-skills, education, and your **GitHub / LinkedIn URLs** (currently placeholders) there.
+Projects, experience, skills, education and profile links live in
+[`src/data/portfolio.js`](src/data/portfolio.js). A few things are set elsewhere:
+
+- Hero typewriter phrases: `src/components/Hero.jsx`
+- Focus areas list: `src/components/About.jsx`
+- Search and link-preview text: `index.html` (preview image: `public/og-image.png`)
+- CV: edit `cv/Abdul_Moiz_CV.yaml`, render it with [rendercv](https://github.com/rendercv/rendercv),
+  then copy the PDF to `public/AbdulMoiz_CV.pdf`
