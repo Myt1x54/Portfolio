@@ -152,7 +152,7 @@ Sep 2025 – Dec 2025
 
 Nov 2025 – Dec 2025
 
-- Implemented Treaps and BSTs from scratch and compared complexity, height and balancing on large Reddit datasets with stream processing. *(C++)*
+- Implemented Treaps and BSTs from scratch and compared complexity, height and balancing on large Reddit datasets with stream processing. *(Python)*
 
 
 

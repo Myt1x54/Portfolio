@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 16,
+    day: 31,
   ),
 )
 
@@ -315,7 +315,7 @@ Computer Science undergraduate with hands-on experience across AI\/LLM agents, M
   [
     #strong[Treaps vs BST — Randomized Search Trees Case Study]
 
-    - Implemented Treaps and BSTs from scratch and compared complexity, height and balancing on large Reddit datasets with stream processing. #emph[(C++)]
+    - Implemented Treaps and BSTs from scratch and compared complexity, height and balancing on large Reddit datasets with stream processing. #emph[(Python)]
 
   ],
   [
